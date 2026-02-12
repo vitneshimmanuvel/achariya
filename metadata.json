@@ -1,0 +1,9 @@
+{
+  "name": "Achariya Smart Transport",
+  "description": "A comprehensive mobile-first school transport ecosystem featuring real-time tracking, AI-powered delay prediction, and dedicated modules for parents, drivers, and school administrators.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
